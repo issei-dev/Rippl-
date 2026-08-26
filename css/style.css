@@ -304,7 +304,7 @@ select {
   height: 100%;
   object-fit: cover;
 }
-
+[hidden] { display: none !important; }
 .media-grid[data-count="1"] {
   aspect-ratio: 16 / 9;
 }
